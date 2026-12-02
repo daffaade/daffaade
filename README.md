@@ -27,7 +27,7 @@ Interested in building **AI-powered applications**, **LLM workflows**, and moder
 ---
 
 ## Next Learning Goals
-- Deepening Machine Learning, Deep Learning, and Computer Vision / NLP
+- Deepening Machine Learning,  Learn Deep Learning, and Learn Computer Vision / NLP
 - Building LLM Agents, RAG pipelines, and AI API integrations
 - Deploying ML models and full-stack AI applications
 
